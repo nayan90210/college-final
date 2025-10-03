@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width">
+	<title>replit</title>
+	<link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+	<header>
+		<h1>Find Your Perfect College!</h1>
+		<p>Enter your information below so we can decide which college is best for you to attend if you are a resident of Virginia.</p>
+	</header>
+
+	<center>
+		<label>Location:</label>
+    <select id="Location">
+      <option value="In State">In-State</option>
+      <option value="Out of state">Out-of-state</option>
+    </select>
+    <br>
+    <br>
+
+    <label>Tuition:</label>
+    <select id="Tuition">
+      <option value=0>$0-$10,000</option>
+      <option value=10001>$10,001-$30,000</option>
+      <option value=30001>$30,001-$50,000</option>
+      <option value=50000>$50,000+</option>
+    </select>
+    <br>
+    <br>
+      
+    <button onclick="getCollege()">Find My College!</button>
+
+   <div class="outputBox">
+  <h2>Your Perfect College:</h2>
+  <img id="campusImage" width="100%" src="">
+  <p id="output"></p>
+</div>
+
+  </center>
+    <script src="script.js"></script>
+  </body>
+</html>
